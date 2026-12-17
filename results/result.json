@@ -1,0 +1,17 @@
+{
+ "name": "slam_kissicp",
+ "group": "SLAM",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "better than the trivial reference",
+ "metric": "ATE m",
+ "value": 0.4908,
+ "chance": 45.2387,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.005,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-17 13:10",
+ "notes": "per sequence [0.8, 0.47, 0.21] (standing still [18.34, 68.87, 48.5]), 200 frames"
+}
